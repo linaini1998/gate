@@ -58,20 +58,7 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 
 # 静态优选域名池（可用 EDGE_HOSTS 整体覆盖）
 DEFAULT_EDGE_HOSTS = [
-    "saas.sin.fan:443",
-    "www.mfyx.cn:443",
-    "cf.nyanya.moe:443",
-    "cf.877774.xyz:443",
-    "cdn.204910.best:443",
-    "cdn.ctn32.us.kg:443",
-    "p.etime.vip:443",
-    "cmcc.vvvv.ee:443",
-    "cfsaas.080112.xyz:443",
-    "cdn.aneko.ink:443",
-    "hk.cf.3666888.xyz:443",
-    "best.hzample.kdns.fr:443",
-    "ctsg.cfyx.aliyun.20237737.xyz:443",
-    "china-unicom.cname.cloudflare.468123.xyz:443",
+    "www.swowd.com:443","img.css.sd:443","cf.qq.ms:443","www.galgamex.net:443","cf.777791.xyz:443","cf.92555.xyz:443","cdn.cnno.de:443","cloudflare-ip.mofashi.ltd:443","cf2.996616.xyz:443","jobsdb.com:443","serviceshub.samsclub.com:443","dango.co:443","email.lg.com:443","vps.cheng2001.top:443","cf-cname.xingpingcn.top:443","p.etime.vip:443","www.dbs.com.sg:443","cdn.7zz.cn:443","www.dentoncounty.gov:443","coreweave.com:443","bestcf.030101.xyz:443","www.vmware.com:443","www.zendesk.com:443","api.producthunt.com:443","cdn.sketch.com:443","www.gov.il:443","go1.dematic.com:443","zoominfo.com:443","static.elfsight.com:443","dynadot.com:443","www.copilot.com:443","test.509666.xyz:443","ahrefs.com:443","store.ubisoft.com:443","kickstarter.com:443","page.mercer.com:443","www.government.is:443","spirol.com:443","debot.ai:443","chrono24.com:443","neko.cloudd.eu.org:443","alternativeto.net:443","unpkg.com:443","cloudflare.tv:443","icook.tw:443","m.iyf.tv:443","www.mediafire.com:443","www.scayle.com:443","www.mc.js.cool:443","www.chess.com:443","www.npmjs.com:443","encryptedsni.com:443","kali.download:443","oxylabs.io:443","www.sofi.com:443","zabc.net:443","prizepicks.com:443","www.acces-maroc.ma:443","journeys.com:443","elegantthemes.com:443","guide.for.edu.sg:443","constitution.congress.gov:443","fbi.gov:443","registry.npmjs.org:443","uptimerobot.com:443","nodejs.org:443","neko.cloudflaree.eu.org:443","packtpub.com:443","www.roche.com:443","investorrelations.medtronic.com:443","sci-hub.al:443","hostinger.com:443","store.ubi.com:443","www.6i5.com:443","wppaunz.com:443","www.apnic.net:443","ippure.com:443","mskcc.org:443","99.co:443","academy.mastercard.com:443","app.rebase.tv:443","webn.cc:443","dogechain.info:443","egov.uscis.gov:443","hubspot.com:443","www.mastervolt.com:443","hy.aaw.qzz.io:443","dash.domain.digitalplat.org:443","leawo.org:443","dx.doi.org:443","registry.yarnpkg.com:443","api.uniapi.io:443","cdns.doon.eu.org:443","snipaste1.speedip.eu.org:443","cf.yj250.bond:443","codexradar.com:443","cdn.ddeed.de:443","nodeloc.cc:443","themeisle.com:443","cdnjs.com:443","pubs.acs.org:443","sourceforge.net:443","envato.com:443","kniu.cc:443","db-ip.com:443","bizclikmedia.com:443","www.visa.com.sg:443","xiaoqi.de:443","autz.org:443","dnew.cc:443","www.bangbenjiaju.com:443","cf.877774.xyz:443","smapi.xystem138.com:443","baota.us.kg:443","api2-ide.imgnxa.com:443","www.proxyrarbg.to:443","upfile.live:443","mokeedev.com:443","lose.edu.eu.org:443","syncfusion.com:443","www.botafogo.com.br:443","servo.org:443","ping.pe:443","www.blibli.com:443","macked.app:443","resources.biginterview.com:443","www.whoer.net:443","www.jsdelivr.com:443","de.102198.xyz:443","crinacle.com:443","deepseek.com.hk:443","cdn.tzpro.xyz:443","sellerlogic.com:443","www.timbuktutravel.com:443","stlouiscountymo.gov:443","kernelsu.com:443","japan.com:443","moegirl.icu:443","cdnjs.loli.net:443","www.visa.com.tw:443","stores.staples.com:443","cdn.2x.nz:443","linkvertise.com:443","www.stayaka.com:443","totoro.im:443","builtbybuffalo.com:443","pt.btschool.club:443","vegasgeek.com:443","47bt.com:443","cf.drxian.dpdns.org:443","cf.0sm.com:443","www.elysee.fr:443","hashi.sbs:443","www.5h.com:443","wallpaperflare.com:443","www.epicgames.com:443","53.fs1.hubspotusercontent-na1.net:443","cfip.1323123.xyz:443","ip.sb:443","moodle.org:443","c-power.com.cn:443","garuda-indonesia.com:443","emos.best:443","w3.org:443",
 ]
 
 DATA_CENTER_ORG_KEYWORDS = [
